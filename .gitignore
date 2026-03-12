@@ -1,0 +1,144 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+backend/static/
+deploy
+deploy/
+plans
+plans/
+SubmittedToMicrosoft/
+SubmittedToMicrosoft
+node_modules
+dist
+dist-ssr
+*.local
+*.db
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# RAG data
+chroma_db/
+chroma_db/*
+*.bin
+
+# Next.js
+.next/
+out/
+
+# Node
+node_modules/
+
+# Build artifacts
+dist/
+build/
+
+
+# Always use LF for source files
+*.js text eol=lf
+*.ts text eol=lf
+*.vue text eol=lf
+*.css text eol=lf
+*.scss text eol=lf
+*.html text eol=lf
+*.yml text eol=lf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.ico binary
+
+
+
+# Python specific
+__pycache__/          # Compiled Python bytecode
+*.pyc                 # Compiled Python bytecode
+*.pyo                 # Optimized Python bytecode
+*.pyd                 # Python DLL files (Windows)
+.Python               # Python virtual environment directory on Windows
+
+# Virtual environment
+venv/                 # Common name for a virtual environment directory
+env/                  # Another common name for a virtual environment directory
+.venv/                # Another common name for a virtual environment directory
+site-packages/        # Where Python packages are installed within a virtual environment
+drtoolkits/venv/
+# Ignore any virtual environment folders named venv or env at any depth
+**/venv/
+**/env/
+
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# VS Code
+.vscode/
+
+# Virtual Environments
+**/venv/
+**/env/
+.venv/
+.env/
+
+# Environment variables
+.env
+*.env
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Test cache
+.pytest_cache/
+.cache/
+
+# SQLite DB
+*.sqlite3
+*.db
+
+# Alembic
+alembic.ini
+migrations/versions/*.pyc
+
+
+# IDEs and Editors
+.idea/                # IntelliJ IDEA project files
+.vscode/              # VS Code settings and launch configurations
+*.sublime-project     # Sublime Text project files
+*.sublime-workspace   # Sublime Text workspace files
+.DS_Store             # macOS specific files
+Thumbs.db             # Windows thumbnail cache files
+
+# Operating System files
+.DS_Store
+.localized
+.settings/
+.project
+.classpath
+
+# Environment variables
+.env                  # Common file for storing environment variables
+.flaskenv             # Specific to Flask applications for environment variables
+
+# Testing
+.pytest_cache/        # pytest cache directory
+htmlcov/              # Coverage.py HTML reports
+.coverage             # Coverage.py data file
+
+# Databases
+*.sqlite3             # SQLite database files (e.g., for Django)
+*.db                  # Generic database files
